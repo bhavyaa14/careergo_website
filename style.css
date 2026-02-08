@@ -1,0 +1,144 @@
+:root{
+--primary-color: #6366f1;
+    --secondary-color: #8b5cf6;
+    --accent-color: #06b6d4;
+    --dark-bg: #0f172a;
+    --card-bg: #0f3879;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --gradient-1: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    --gradient-2: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+
+}
+
+nav{
+  background-color: rgb(73, 82, 171);
+}
+   
+.container{
+  width: 100%;
+  background-color: rgb(73, 82, 171);
+
+}
+
+.header {
+  background-color: var(--text-primary);
+  color: var(--card-bg);
+  margin-top: 100px;
+  
+}
+
+.head{
+  width: 100%;
+  height: 100%;
+  display: flex;
+
+}
+.parent {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  background: url("./images/front_page.jpeg");
+  background-size: cover;
+  position: relative;
+  margin-top: 150px;
+}
+
+.child{
+  width: 600px;
+  height: 300px;
+  color: var(--text-primary);
+  background-color:transparent;
+  border: 1px solid white;
+   
+}
+
+.full{
+  width: 700px;
+  height: 800px;
+  margin: 0;
+  padding: 0;
+  background: url("./images/front_page.jpeg");
+  background-size: cover;
+  position: relative;
+  margin-top: 70px;
+}
+
+.password{
+  color: rgb(121, 135, 241);
+}
+
+.login{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image{
+
+  width: 500px;
+  height: 500px;
+}
+
+.right{
+
+  margin-left: 400px;
+}
+
+.left{
+
+  margin-left: 700px;
+}
+
+.left_up{
+  margin-left: 700px;
+  margin-bottom: 300px;
+}
+
+.right_up{
+ width: 900px;
+ height: 900px;
+ margin-left: 400px;
+}
+
+.photo{
+  background-color: var(--text-primary);
+  width: 507px;
+  height: 400px;
+}
+
+.hero{
+    color: var(--card-bg);
+
+}
+
+.footer{
+  background-color: rgb(73, 82, 171);
+  color: white;
+}
+
+.icons{
+  color: white;
+}
+
+.box{
+  width: 700px;
+  height: 80px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid grey;
+
+}
+
+.pro{
+
+  margin-left: 500px;
+}
+

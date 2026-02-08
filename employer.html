@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <!-- custom css link -->
+
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- bs cdn -->
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- bs js -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <!-- fontawesome -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body>
+
+  <!-- navbar start -->
+
+  <nav class="navbar navbar-expand-lg ">
+    <div class="container">
+      <a class="navbar-brand fw-bolder fs-3 text-white " href="#">CareerGo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-3 mt-2 ">
+          <li class="nav-item">
+            <a class="nav-link active text-white " aria-current="page" href="./employer.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="#">Manage Jobs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="#">Notification</a>
+          </li>
+          <!-- <li class="nav-item">
+            <a class="nav-link active text-white" href="#">Applicants</button></a>
+          </li> -->
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- navbar end -->
+
+  <!-- header start -->
+  <div>
+    <div class="head border-1 border-primary">
+      <div class="card mb-3" style="width: 100vw; height:100vh;">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img class="photo" src="./images/undraw_hire_hadq.svg" class="img-fluid rounded-start" alt="">
+          </div>
+          <div class="col-md-8 header">
+            <div class="card-body">
+              <h1 class="card-title text-center header">Hire Your Ideal Candidate</h1>
+              <form class="d-flex justify-content-center align-item-center mt-5">
+                <input class=" me-2" type="search" placeholder="Skill, Title, Keyword">
+                <button class="btn btn-primary" type="submit">Search</button>
+              </form>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- header end -->
+
+        <!-- box start -->
+
+        <div class="box mt-5 p-5 mx-auto rounded">
+          <span class="p-3">
+            <h4 class="fw-bolder text-center">12</h4>
+            <h5>Job posts</h5>
+          </span>
+          <span class="p-3">
+            <h4 class="fw-bolder text-center">45</h4>
+            <h5>Applicants</h5>
+          </span>
+          <span class="p-3">
+            <h4 class="fw-bolder text-center">10</h4>
+            <h5>Shortlisted</h5>
+          </span>
+          <span class="p-3">
+            <h4 class="fw-bolder text-center">3</h4>
+            <h5>Interview Scheduled</h5>
+          </span>
+        </div>
+
+        <!-- box end -->
+
+        <!-- application start -->
+        <div>
+
+          <h2 class="hero p-3 text-center mt-4">Applications</h2>
+          <div class="card w-50 mx-auto">
+            <div class="card-body">
+              <h5 class="card-title">Diya</h5>
+              <p class="card-text">UI / UX , Graphic Design<a href="#" class="btn btn-primary  pro">View Profile</a></p>
+            </div>
+          </div>
+          <div class="card w-50 mx-auto mt-4">
+            <div class="card-body">
+              <h5 class="card-title">Nithya</h5>
+              <p class="card-text"> Python , C++ , Javascript<a href="#" class="btn btn-primary pro">View Profile</a>
+              </p>
+            </div>
+          </div>
+          <div class="card w-50 mx-auto mt-4">
+            <div class="card-body">
+              <h5 class="card-title">Gowtham</h5>
+              <p class="card-text">Machine Learning & AI <a href="#" class="btn btn-primary pro ">Shortlist</a></p>
+            </div>
+          </div>
+
+        </div>
+        <!-- application end -->
+
+        <!-- interview start -->
+
+        <div>
+          <h2 class="hero p-3 text-center mt-3">Interview Invite</h2>
+          <div class="card w-50 mx-auto mt-4">
+            <div class="card-body">
+              <h5 class="card-title">John Doe</h5>
+              <p class="card-text"><em>Role: Software Developer</em></p>
+              <p class="card-text"><em> Date & Time : (08 / 09 / 2025  ,  10 pm)</em></p>
+              <p class="card-text"><em>Mode Of Interview: Online(Zoom)</em></p>
+
+              <a href="#" class="btn btn-primary text-center ">Send Invite</a>
+            </div>
+          </div>
+        </div>
+        <!-- interview end -->
+
+        <!-- footer start -->
+
+        <div class="footer text-center mt-5">
+          <h5 class="mt-2"><em>About Us</em></h5>
+          <p class="mb-2">"CareerGo connects talented professionals with the right opportunities through trust and
+            innovation"</p>
+          <div class="mb-3">
+            <a href="#" class="icons me-3"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="icons me-3"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#" class="icons me-3"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" class="icons me-3"><i class="fa-brands fa-twitter"></i></i></a>
+            <p class=" mt-2 text-center"> © 2025 CareerGo All rights reserved.</p>
+          </div>
+        </div>
+
+        <!-- footer end -->
+
+      </div>
+    </div>
+
+
+
+  </div>
+
+</body>
+
+</html>
